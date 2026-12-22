@@ -11,13 +11,13 @@ My friend asked AI to generate the document. Without infringement of copyright, 
 
 Now ChatGPT is from Venus and Claude is from Mars. So ChatGPT generated this post facto document and this LLM is verbose. If you ask it “what”, it will reply with a history going back to 10000 years, it will answer why, how, where, whence, who but it will skip “what”.
 
-Now I could not have made head and tail of this post facto architecture document. Moreover, my friend used all names from Junglebook like Mowguli (server) and Baloo and Bageera and Shere Khan and Akela to label sub systems.
+Now I could not have made head and tail of this post facto architecture document. Moreover, my friend used all names from Jungle Book like Mowguli (server) and Baloo and Bagheera and Shere Khan and Akela to label sub systems.
 
 So I could not make out whether it is instrument provided software or written by my friend using LLM. Also, if I were to write a specs document, it would have an Intro, brief description, terms and then sub system wise details, and ending with server details.
 
 So I used Claude. Claude is from Mars. It gave me a summary, which was the briefest possible version of the big, beautiful document. So I was back to square -1.
 
-So I shifted gears. I asked Claude a series of questions beginning with what Bageera and Baloo are and ending with asking whether this document talks about security, backups, audit trails, scalability, multi booth etc. And wherever the document was silent — Claude said so.
+So I shifted gears. I asked Claude a series of questions beginning with what Bagheera and Baloo are and ending with asking whether this document talks about security, backups, audit trails, scalability, multi booth etc. And wherever the document was silent — Claude said so.
 
 And then asked Claude to generate a document with these questions. Which I edited mostly for my benefit.
 
