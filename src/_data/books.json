@@ -1,13 +1,67 @@
 [
-  { "slug": "a-house-of-generations", "title": "A House of Generations", "subtitle": "A novel in four volumes", "line": "A family in Pune, and the generations under one roof.",
+  {
+    "slug": "a-house-of-generations",
+    "title": "A House of Generations",
+    "subtitle": "A novel in four volumes",
+    "line": "Five generations living in cheerful, affectionate, occasionally exhausting proximity.",
     "volumes": [
-      { "name": "Volume 1: Foundations", "cover": "house-1.jpg" },
-      { "name": "Volume 2: Extensions", "cover": "house-2.jpg" },
-      { "name": "Volume 3: Load Bearing", "cover": "house-3.jpg" },
-      { "name": "Volume 4: Same Floor", "cover": "house-4.jpg" } ],
-    "description": "", "links": [] },
-  { "slug": "accidental-manager", "title": "No MBA Required", "subtitle": "Confessions of an Accidental Manager", "line": "On managing people.", "cover": "no-mba-manager.jpg", "description": "", "links": [] },
-  { "slug": "accidental-entrepreneur", "title": "No MBA Required", "subtitle": "Confessions of an Accidental Entrepreneur", "line": "On running a company.", "cover": "no-mba-entrepreneur.jpg", "description": "", "links": [] },
-  { "slug": "the-ego-and-the-eternal", "title": "The Ego and the Eternal", "subtitle": "Notes to Myself — and Beyond", "line": "Philosophy. This volume is on the mind.", "cover": "ego-eternal.jpg", "description": "", "links": [] },
-  { "slug": "rites-of-passage", "title": "Rites of Passage", "subtitle": "A novel", "line": "The first novel, published in 2016.", "cover": "rites-of-passage.jpg", "description": "", "links": [] }
+      {
+        "name": "Volume 1: Foundations",
+        "cover": "house-1.jpg",
+        "description": "Somewhere in an apartment building, a Gen X man is trying to drink his chai in peace.\n\nHe will not succeed.\n\nHis mother issues commands through eyebrows and considers the fridge her personal architectural project. His cousin Harsh explains lunch using spiritual philosophy and eats it anyway. Next door, through a connecting door that was a catastrophic miscalculation, live two boys — Addie, twelve, who speaks like a CTO and fact-checks adults mid-sentence, and Kabir, eight, who arrives like weather and leaves like sunshine. Occasionally, his boss Jerry calls from Australia with motivational metaphors. Rana, from America, offers unsolicited wisdom on balance, hydration, and fermentation. And hovering near the ceiling, is Spirit-Adbhut — ancient, smoky, unreliable about his own history, and entirely accurate about everyone else's.\n\nNothing dramatic happens in this house.\n\nThat is precisely the point.\n\nA House of Generations is a series about five generations living in cheerful, affectionate, occasionally exhausting proximity — where the crises are small, the warmth is large, and the chai is always on. Fans of P.G. Wodehouse, Hrishikesh Mukherjee, and anyone who has ever shared a kitchen with someone who has Opinions About Rice will feel immediately at home.\n\nFoundations is where it all begins."
+      },
+      {
+        "name": "Volume 2: Extensions",
+        "cover": "house-2.jpg",
+        "description": "The house has settled. The connecting door is a way of life. The chai is always on.\n\nBut something is shifting.\n\nKabir is finding that the world outside the house has opinions about him — not all of them kind. Addie is discovering that some things cannot be solved with a notebook and a sharp enough analysis. And Harsh — dramatic, intuitive, perpetually certain he is not good enough — is quietly, stubbornly, finding his feet.\n\nJerry still sends keynote emails. Rana still explains everything twice. Mother still wins every argument she enters and several she doesn't.\n\nAnd Spirit-Adbhut watches all of it with the satisfaction of someone who has seen five thousand years of human beings figuring themselves out — and never gets tired of it.\n\nExtensions is where the house grows deeper."
+      },
+      {
+        "name": "Volume 3: Load Bearing",
+        "cover": "house-3.jpg",
+        "description": "Every house has walls that cannot come down.\n\nIn this one, they are not made of brick.\n\nLoad Bearing is where the house is tested — not by tragedy, not by rupture, but by the ordinary weight of time. Kabir grows. Addie softens, slightly. Harsh discovers he is more capable than he thought, which surprises nobody except Harsh. And the connecting door between two flats continues to be the most consequential architectural decision in the building.\n\nSome things hold. They were always going to."
+      },
+      {
+        "name": "Volume 4: Same Floor",
+        "cover": "house-4.jpg",
+        "description": "Every house has walls that cannot come down.\n\nIn this one, they are not made of brick. They are made of small decisions, repeated daily — to show up, to stay, to not make a fuss about either. To ask the right question at the right moment. To know when silence is kinder than words.\n\nBy the time I finished this volume, something had completed itself that I hadn't planned. Harsh moved across the hallway. Kabir moved into Harsh's room. Harshita arrived and understood the floor without being told how it worked. The twins came. Dillon and Delina found their way to Coorg. Addie's consultancy began doing what consultancies do when they are built by someone who genuinely thinks.\n\nAnd through all of it, the house simply continued.\n\nThat is what this series has always been about, I think. Not events. Not arrivals and departures. Not the moments that announce themselves. But the texture of time spent together — the morning runs, the connecting door left open, the chai that is always, somehow, on. The way people stop needing reasons to gather.\n\nFour volumes. Five generations. One floor.\n\nSome of these moments are invented. Some are borrowed from life. By the end, I could no longer always tell which was which. I suspect that is how it should be.\n\nThe house holds.\n\nIt has always held.\n\nIt will hold."
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "accidental-manager",
+    "title": "No MBA Required",
+    "subtitle": "Confessions of an Accidental Manager",
+    "line": "No framework. No acronym. Just thirty years of paying attention.",
+    "cover": "no-mba-manager.jpg",
+    "description": "Nobody handed Nachiket Bapat a management career. He stumbled into it — a quiet kid from a small railway town in Madhya Pradesh who spent his childhood being ignored, moved alone to Mumbai, argued too much in meetings, and somehow ended up leading teams, managing clients, and running his own company for a decade.\n\nNo MBA. No framework. No acronym.\n\nJust thirty years of paying attention.\n\nNo MBA Required — Confessions of an Accidental Manager is not a management theory book. There is no matrix, no pyramid, nothing that requires a whiteboard. It is fifteen chapters of hard won wisdom — from position power versus personality power, to what a chocolate bar on a Saturday taught him about motivation, to why the best managers make themselves dispensable.\n\nHonest. Occasionally self-deprecating. Always practical.\n\nFor anyone who ever inherited a difficult team, disagreed with their boss but implemented the decision anyway, or gave someone their first real opportunity — this book will feel like a conversation with someone who has been there.\n\nAnd survived.",
+    "links": []
+  },
+  {
+    "slug": "accidental-entrepreneur",
+    "title": "No MBA Required",
+    "subtitle": "Confessions of an Accidental Entrepreneur",
+    "line": "The successes and failures are both in here.",
+    "cover": "no-mba-entrepreneur.jpg",
+    "description": "Nobody warns you about the regulatory maze.\n\nOr the CA who files revised returns without telling you why. Or the job sites that send five hundred CVs from people who didn't read the description. Or the day you realise your accumulated profits are not a cushion — they are a countdown.\n\nNachiket Bapat ran his own software company for ten years. He built products nobody bought, hired MBAs who didn't sell, misread a market that was moving faster than he expected, and eventually applied a stop loss — not dramatically, not heroically, just honestly.\n\nHe also navigated government portals that ran on incompatible versions of Java, said no to a client who wanted built-in corruption, and set up a foreign subsidiary for a friend in Australia using everything the failures had taught him.\n\nNo MBA Required — Confessions of an Accidental Entrepreneur is the second volume in the No MBA Required series. Parts 1, 2 and 3 go deeper into management — knowing your terrain, leading with authority and warmth, handling difficult situations. Part 4 is the entrepreneurship story — unfiltered, self critical, and occasionally funny.\n\nThe successes and failures are both in here.\n\nNo MBA required. Just the willingness to look at what happened and learn from it.",
+    "links": []
+  },
+  {
+    "slug": "the-ego-and-the-eternal",
+    "title": "The Ego and the Eternal",
+    "subtitle": "Notes to Myself — and Beyond",
+    "line": "One mind working honestly through the questions that matter.",
+    "cover": "ego-eternal.jpg",
+    "description": "We all carry more than one version of ourselves.\n\nThere is the self we show the world. The self we admit to in quiet moments. The self we know exists but would rather not look at. And the self we are reaching toward.\n\nThis book begins on a floor — literally. A man lying in his underwear, unable to move, understanding for the first time that the body is in charge. From there it moves through the anger that forms like a pearl, the comparison that creeps in quietly, the insecurity that wears four different faces, and the borrowed morality nobody thought to question.\n\nBut Part One keeps raising a question it cannot answer: who is doing the watching?\n\nPart Two goes looking for that answer — not in a library, but in four decades of reading, cogitating, and sitting with the hardest questions Vedanta raises. What is Brahman? Who is the witness? Why does any of this exist at all?\n\nThe Ego and the Eternal is not a book of prescriptions. It does not promise transformation. It is one mind working honestly through the questions that matter — and arriving, eventually, at something whole.\n\nFor readers who have always suspected that the ancient and the psychological are not two different conversations.",
+    "links": []
+  },
+  {
+    "slug": "rites-of-passage",
+    "title": "Rites of Passage",
+    "subtitle": "A novel",
+    "line": "Raghu is a loner in his early thirties. Aryaman is eighteen, and needs a home.",
+    "cover": "rites-of-passage.jpg",
+    "description": "‘Rites of Passage’, a novel, is aimed at any person in the age group of thirteen to 23 year old – the time when they are discovering themselves. Paradoxically this book is meant for all - as people rarely grow beyond 20, emotionally.\n\nNo sex, no thriller, no intrigues, no melodrama. I always wanted to write a novel with none of these features and still the writing should make a reader feel good. Could it be done?\n\nThere are two main characters – Raghu and Aryaman.\n\nRaghu is in early thirties. He is a loner, cynical and sort of a drifter. Suddenly he finds himself in a situation to provide a home to his cousin Aryaman.\n\nAryaman is a boy or young man of age 18. Aryaman is awkward as any person is in that age group. Moreover he has been dominated by his parents who were empathetic on shoulds and should-nots.\n\nThis book is written in first person as a story told by Aryaman, with comments from Raghu, interspersed.\n\nThis story traces evolution of two main characters – Raghu, getting a steadying influence in his life and turning more “human” and Aryaman getting a mentor, realizing his potential.",
+    "links": []
+  }
 ]

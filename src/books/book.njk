@@ -4,15 +4,26 @@ pagination: { data: books, size: 1, alias: book, addAllPagesToCollections: true 
 permalink: "/books/{{ book.slug }}.html"
 eleventyComputed: { title: "{{ book.title }}: {{ book.subtitle }}", summary: "{{ book.line }}" }
 ---
-<div class="page book{% if book.volumes %} multi{% endif %}">
-{% if book.volumes %}<div class="four named">{% for v in book.volumes %}<figure><img src="../img/{{ v.cover }}" alt="Cover of {{ v.name }}" width="221" height="353"><figcaption>{{ v.name }}</figcaption></figure>{% endfor %}</div>
-{% else %}<img class="cover" src="../img/{{ book.cover }}" alt="Cover of {{ book.title }}" width="221" height="353">{% endif %}
-<div>
+{% macro text(t) %}{% for p in t.split("\n\n") %}<p>{{ p }}</p>{% endfor %}{% endmacro %}
+{% macro where(book, site) %}<h2>Where to find it</h2>
+<ul class="where">{% if book.links.length %}{% for l in book.links %}<li>{{ l.language }}, {{ l.format }}: <a href="{{ l.url }}">{{ l.shop }}</a></li>{% endfor %}{% else %}<li>English, Kindle: <a href="{{ site.allBooksLink }}">Nachiket Bapat on Amazon</a></li>{% endif %}</ul>
+<p class="back"><a href="../books.html">All books</a></p>{% endmacro %}
+{% if book.volumes %}
+<div class="page">
   <h1>{{ book.title }}</h1>
   <p class="sub">{{ book.subtitle }}</p>
-  <p class="lead">{{ book.line }}</p>
-  {% if book.description %}{% for p in book.description.split("\n\n") %}<p>{{ p }}</p>{% endfor %}{% else %}<p class="filler">Filler: the full description goes here.</p>{% endif %}
-  <h2>Where to find it</h2>
-  <ul class="where">{% if book.links.length %}{% for l in book.links %}<li>{{ l.language }}, {{ l.format }}: <a href="{{ l.url }}">{{ l.shop }}</a></li>{% endfor %}{% else %}<li>English, Kindle: <a href="{{ site.allBooksLink }}">Nachiket Bapat on Amazon</a></li>{% endif %}</ul>
-  <p class="back"><a href="../books.html">All books</a></p>
-</div></div>
+  {% for v in book.volumes %}<section class="book vol">
+    <img class="cover" src="../img/{{ v.cover }}" alt="Cover of {{ book.title }}, {{ v.name }}" width="221" height="353">
+    <div><h2>{{ v.name }}</h2>{{ text(v.description) }}</div>
+  </section>{% endfor %}
+  <div class="end">{{ where(book, site) }}</div>
+</div>
+{% else %}
+<div class="page book">
+  <img class="cover" src="../img/{{ book.cover }}" alt="Cover of {{ book.title }}" width="221" height="353">
+  <div><h1>{{ book.title }}</h1>
+  <p class="sub">{{ book.subtitle }}</p>
+  {{ text(book.description) }}
+  {{ where(book, site) }}</div>
+</div>
+{% endif %}
