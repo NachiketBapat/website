@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Blog
+permalink: /blog.html
+---
+<div class="page">
+<h1>Blog</h1>
+<p class="lead">Articles on management, technology, philosophy and life.</p>
+<ul class="list">{% for p in collections.posts %}<li><h2><a href="{{ p.url | rel(page.url) }}">{{ p.data.title }}</a></h2><p>{{ p.data.summary }}</p><p class="date">{{ p.date | day }}</p></li>{% endfor %}</ul>
+</div>

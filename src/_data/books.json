@@ -1,0 +1,13 @@
+[
+  { "slug": "a-house-of-generations", "title": "A House of Generations", "subtitle": "A novel in four volumes", "line": "A family in Pune, and the generations under one roof.",
+    "volumes": [
+      { "name": "Volume 1: Foundations", "cover": "house-1.jpg" },
+      { "name": "Volume 2: Extensions", "cover": "house-2.jpg" },
+      { "name": "Volume 3: Load Bearing", "cover": "house-3.jpg" },
+      { "name": "Volume 4: Same Floor", "cover": "house-4.jpg" } ],
+    "description": "", "links": [] },
+  { "slug": "accidental-manager", "title": "No MBA Required", "subtitle": "Confessions of an Accidental Manager", "line": "On managing people.", "cover": "no-mba-manager.jpg", "description": "", "links": [] },
+  { "slug": "accidental-entrepreneur", "title": "No MBA Required", "subtitle": "Confessions of an Accidental Entrepreneur", "line": "On running a company.", "cover": "no-mba-entrepreneur.jpg", "description": "", "links": [] },
+  { "slug": "the-ego-and-the-eternal", "title": "The Ego and the Eternal", "subtitle": "Notes to Myself — and Beyond", "line": "Philosophy. This volume is on the mind.", "cover": "ego-eternal.jpg", "description": "", "links": [] },
+  { "slug": "rites-of-passage", "title": "Rites of Passage", "subtitle": "A novel", "line": "The first novel, published in 2016.", "cover": "rites-of-passage.jpg", "description": "", "links": [] }
+]

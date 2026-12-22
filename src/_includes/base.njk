@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="claude:search" content="Author website of Nachiket Bapat, a writer in Pune. Pages for his books, apps, thinking lessons and blog, reached from an illustrated yellow house wall with shuttered windows.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ summary or 'Books, apps, lessons in thinking and articles by Nachiket Bapat.' }}">
+<link rel="canonical" href="{{ site.url }}{{ '/' if page.url == '/index.html' else page.url }}">
+<link rel="stylesheet" href="{{ '/css/site.css' | rel(page.url) }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="name" href="{{ '/index.html' | rel(page.url) }}">{{ site.name }}</a>
+  <nav aria-label="Main">
+    {% for n in [['Books','/books.html','/books'],['Apps','/apps.html','/apps'],['Thinking','/thinking.html','/thinking'],['Blog','/blog.html','/blog'],['About','/about.html','/about']] %}<a href="{{ n[1] | rel(page.url) }}"{% if n[2] in page.url %} aria-current="page"{% endif %}>{{ n[0] }}</a>{% endfor %}
+  </nav>
+</header>
+<main id="main">
+{{ content | safe }}
+</main>
+<footer>
+  <p class="name">{{ site.name }}</p>
+  <p>Pune, India</p>
+  {% if site.email %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endif %}
+</footer>
+</body>
+</html>

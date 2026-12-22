@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: About
+permalink: /about.html
+---
+<div class="read about">
+<img src="img/nachiket-bapat.png" alt="Nachiket Bapat" width="82" height="83">
+<h1>About</h1>
+<p>Nachiket Bapat writes about the people who make ordinary life extraordinary — and the ideas worth sitting with for a lifetime.</p>
+<p>He has spent four decades at the intersection of technology, management, and philosophy. He writes fiction, management essays, personal essays, and philosophy.</p>
+<p>His non-fiction includes <cite>No MBA Required</cite> and <cite>The Ego and the Eternal</cite>. His fiction includes <cite>A House of Generations</cite> and <cite>Rites of Passage</cite>.</p>
+<h2>Contact</h2>
+{% if site.email %}<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% else %}<p class="filler">Filler: the public email address goes here.</p>{% endif %}
+</div>
