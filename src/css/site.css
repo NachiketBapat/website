@@ -9,7 +9,7 @@
 @font-face{font-family:Tiro;font-weight:400;font-display:swap;src:url(../fonts/tiro-devanagari-marathi-devanagari-400-normal.woff2) format('woff2');unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
 @font-face{font-family:Tiro;font-style:italic;font-display:swap;src:url(../fonts/tiro-devanagari-marathi-latin-400-italic.woff2) format('woff2')}
 
-:root{color-scheme:light;--wall:#f4b92f;--shutter:#0d5c55;--ink:#2f1c40;--flower:#b0175c;--soft:#6a5a78;--line:#ddd5e3;--pad:max(20px,calc((100vw - 1180px)/2))}
+:root{color-scheme:light;--wall:#f8981d;--shutter:#4f2181;--ink:#2a1240;--flower:#7a1fa2;--soft:#6a5a78;--line:#ddd5e3;--pad:max(20px,calc((100vw - 1180px)/2))}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#fff;color:var(--ink);font:400 18px/1.6 Mukta,sans-serif;overflow-x:clip}
@@ -25,7 +25,7 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 header a{color:#fff;text-decoration:none}header .name{font-size:23px;padding:8px 0}
 nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:8px 0;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current]{border-color:var(--wall)}
-.wall{background:var(--wall);padding:56px var(--pad) 64px;display:grid;grid-template-columns:4fr 7fr;gap:48px;align-items:center;border-bottom:14px solid #a8452c}
+.wall{background:var(--wall);padding:56px var(--pad) 64px;display:grid;grid-template-columns:4fr 7fr;gap:48px;align-items:center;border-bottom:14px solid #c9640a}
 .wall h1{font-size:clamp(50px,6.6vw,88px);line-height:.98;margin-bottom:24px}
 .wall p{font-size:21px;line-height:1.45;max-width:24em;margin:0}
 .windows{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 26px}

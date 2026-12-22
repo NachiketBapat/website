@@ -1,7 +1,8 @@
 name: Publish website
 on:
-  push:
-    branches: [main]
+  # Add these two lines back once the site is approved to go live:
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
