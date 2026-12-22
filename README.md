@@ -31,7 +31,7 @@ The code is the part after `watch?v=` in the video's address.
 
 ## Change a book's links
 
-Edit `src/_data/books.json`. A book with an empty `links` list shows the common Amazon link from `src/_data/site.json`. To give a book its own links:
+Edit `src/_data/books.json`. A book with an empty `links` list shows the common shop links from `src/_data/site.json`. Google Books and Pothi are listed there with an empty `url`: fill it in and the link appears on the site. To give a book its own links:
 
 ```
 "links": [

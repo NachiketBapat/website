@@ -6,7 +6,7 @@ eleventyComputed: { title: "{{ book.title }}: {{ book.subtitle }}", summary: "{{
 ---
 {% macro text(t) %}{% for p in t.split("\n\n") %}<p>{{ p }}</p>{% endfor %}{% endmacro %}
 {% macro where(book, site) %}<h2>Where to find it</h2>
-<ul class="where">{% if book.links.length %}{% for l in book.links %}<li>{{ l.language }}, {{ l.format }}: <a href="{{ l.url }}">{{ l.shop }}</a></li>{% endfor %}{% else %}<li>English, Kindle: <a href="{{ site.allBooksLink }}">Nachiket Bapat on Amazon</a></li>{% endif %}</ul>
+<ul class="where">{% if book.links.length %}{% for l in book.links %}<li>{{ l.language }}, {{ l.format }}: <a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.shop }}</a></li>{% endfor %}{% else %}{% for s in site.shops %}{% if s.url %}<li>English, {{ s.format }}: <a href="{{ s.url }}" target="_blank" rel="noopener">Nachiket Bapat on {{ s.name }}</a></li>{% endif %}{% endfor %}{% endif %}</ul>
 <p class="back"><a href="../books.html">All books</a></p>{% endmacro %}
 {% if book.volumes %}
 <div class="page">

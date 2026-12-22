@@ -62,3 +62,4 @@ footer{background:var(--ink);color:#fff;padding:36px var(--pad);display:flex;fle
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .vol{padding:44px 0;border-top:1px solid var(--line)}.vol h2{font-size:30px;margin:0 0 16px}
 .end{border-top:1px solid var(--line);padding-top:32px}.end h2{font-size:24px;margin-bottom:8px}
+.soon{margin-top:64px;border-top:1px solid var(--line);padding-top:32px}.soon dt{font:400 23px/1.2 Tiro,serif}.soon dd{color:var(--soft);margin:4px 0 20px}

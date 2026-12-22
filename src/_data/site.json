@@ -1,6 +1,10 @@
 {
   "name": "Nachiket Bapat",
   "url": "https://nachiketbapat.com",
-  "allBooksLink": "https://www.amazon.in/stores/Nachiket-Bapat/author/B01EHEZ0PO",
-  "email": "raghuvashishth.author@gmail.com"
+  "email": "raghuvashishth.author@gmail.com",
+  "shops": [
+    { "name": "Amazon", "format": "Kindle", "url": "https://www.amazon.in/stores/Nachiket-Bapat/author/B01EHEZ0PO" },
+    { "name": "Google Books", "format": "ebook", "url": "" },
+    { "name": "Pothi", "format": "print", "url": "" }
+  ]
 }

@@ -5,9 +5,11 @@ permalink: /books.html
 ---
 <div class="page">
 <h1>Books</h1>
-<p class="lead">Two novels, two books on management and one on philosophy. <a href="{{ site.allBooksLink }}">See them all on Amazon</a></p>
+<p class="lead">Two novels, two books on management and one on philosophy. See them all on {% for s in site.shops %}{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a> {% endif %}{% endfor %}</p>
 {% set h = books[0] %}
 <section class="series"><div class="four">{% for v in h.volumes %}<img src="img/{{ v.cover }}" alt="Cover of {{ h.title }}, {{ v.name }}" width="221" height="353">{% endfor %}</div>
 <h2><a href="books/{{ h.slug }}.html">{{ h.title }}</a></h2><p>{{ h.subtitle }}. {{ h.line }}</p></section>
 <ul class="shelf">{% for b in books %}{% if b.cover %}<li><a href="books/{{ b.slug }}.html"><img src="img/{{ b.cover }}" alt="" width="221" height="353"><h2>{{ b.title }}</h2></a><p>{{ b.subtitle }}</p></li>{% endif %}{% endfor %}</ul>
+<section class="soon"><h2>Coming soon</h2>
+<dl>{% for c in comingSoon %}<dt>{{ c.title }}</dt><dd>{{ c.about }}</dd>{% endfor %}</dl></section>
 </div>
