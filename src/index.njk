@@ -35,14 +35,11 @@ permalink: /index.html
     <div class="vine">{% include "vine.svg" %}</div>
   </div>
 </section>
-{% set house = books[0] %}
-<section class="house">
-  <div>
-    <h2><a href="books/{{ house.slug }}.html">{{ house.title }}</a></h2>
-    <p>{{ house.line }} {{ house.subtitle }}.</p>
-    <a class="btn" href="books/{{ house.slug }}.html">See the four volumes</a>
-  </div>
-  <div class="four">{% for v in house.volumes %}<img src="img/{{ v.cover }}" alt="Cover of {{ house.title }}, {{ v.name }}" width="221" height="353">{% endfor %}</div>
+<section class="genres" aria-label="Books">
+{% for g in genres | shelves(books, comingSoon) %}<div class="genre">
+  <div><h2><a href="books.html#{{ g.id }}">{{ g.name }}</a></h2><p>{{ g.line }}</p></div>
+  <ul class="strip">{% for c in g.covers %}<li><a href="{{ c.href }}"><img src="img/{{ c.img }}" alt="{{ c.title }}, {{ c.sub }}" width="221" height="353"></a></li>{% endfor %}</ul>
+</div>{% endfor %}
 </section>
 {% if collections.posts.length %}{% set p = collections.posts[0] %}
 <section class="latest">

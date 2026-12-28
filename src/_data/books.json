@@ -1,6 +1,7 @@
 [
   {
     "slug": "a-house-of-generations",
+    "genre": "Fiction",
     "title": "A House of Generations",
     "subtitle": "A novel in four volumes",
     "line": "Five generations living in cheerful, affectionate, occasionally exhausting proximity.",
@@ -30,6 +31,7 @@
   },
   {
     "slug": "accidental-manager",
+    "genre": "Management",
     "title": "No MBA Required",
     "subtitle": "Confessions of an Accidental Manager",
     "line": "No framework. No acronym. Just thirty years of paying attention.",
@@ -39,6 +41,7 @@
   },
   {
     "slug": "accidental-entrepreneur",
+    "genre": "Management",
     "title": "No MBA Required",
     "subtitle": "Confessions of an Accidental Entrepreneur",
     "line": "The successes and failures are both in here.",
@@ -48,6 +51,7 @@
   },
   {
     "slug": "the-ego-and-the-eternal",
+    "genre": "Philosophy and Spirituality",
     "title": "The Ego and the Eternal",
     "subtitle": "Notes to Myself — and Beyond",
     "line": "One mind working honestly through the questions that matter.",
@@ -57,6 +61,7 @@
   },
   {
     "slug": "rites-of-passage",
+    "genre": "Fiction",
     "title": "Rites of Passage",
     "subtitle": "A novel",
     "line": "Raghu is a loner in his early thirties. Aryaman is eighteen, and needs a home.",

@@ -12,7 +12,7 @@ eleventyComputed: { title: "{{ book.title }}: {{ book.subtitle }}", summary: "{{
 <div class="page">
   <h1>{{ book.title }}</h1>
   <p class="sub">{{ book.subtitle }}</p>
-  {% for v in book.volumes %}<section class="book vol">
+  {% for v in book.volumes %}<section class="book vol" id="volume-{{ loop.index }}">
     <img class="cover" src="../img/{{ v.cover }}" alt="Cover of {{ book.title }}, {{ v.name }}" width="221" height="353">
     <div><h2>{{ v.name }}</h2>{{ text(v.description) }}</div>
   </section>{% endfor %}
