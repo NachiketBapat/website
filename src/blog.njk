@@ -3,8 +3,11 @@ layout: base.njk
 title: Blog
 permalink: /blog.html
 ---
+<section class="room">
+  <div><h1>Blog</h1>
+  <p class="lead">Articles on management, technology, philosophy and life.</p></div>
+  <div class="window"><i></i><img src="img/room-den.jpg" alt="A den with a writing desk, a bookcase, a picture of Krishna and an armchair by an open window" width="1200" height="960"><i></i></div>
+</section>
 <div class="page">
-<h1>Blog</h1>
-<p class="lead">Articles on management, technology, philosophy and life.</p>
 {% if collections.posts.length %}<ul class="list">{% for p in collections.posts %}<li><h2><a href="{{ p.url | rel(page.url) }}">{{ p.data.title }}</a></h2><p>{{ p.data.summary }}</p><p class="date">{{ p.date | day }}</p></li>{% endfor %}</ul>{% else %}<p>The first article is on its way.</p>{% endif %}
 </div>
