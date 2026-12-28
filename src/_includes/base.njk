@@ -6,7 +6,8 @@
 <meta name="claude:search" content="Author website of the writer Nachiket Bapat. Pages for his books, apps, thinking lessons and blog, reached from an illustrated cream house wall with shuttered windows.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{{ summary or 'Books, apps, lessons in thinking and articles by Nachiket Bapat.' }}">
-<link rel="canonical" href="{{ site.url }}{{ '/' if page.url == '/index.html' else page.url }}">
+{% if movedTo %}<meta http-equiv="refresh" content="0; url={{ movedTo }}">
+<link rel="canonical" href="{{ movedTo }}">{% else %}<link rel="canonical" href="{{ site.url }}{{ '/' if page.url == '/index.html' else page.url }}">{% endif %}
 <link rel="stylesheet" href="{{ '/css/site.css' | rel(page.url) }}">
 </head>
 <body>
