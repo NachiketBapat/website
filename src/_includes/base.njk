@@ -8,7 +8,7 @@
 <meta name="description" content="{{ summary or 'Books, apps, lessons in thinking and articles by Nachiket Bapat.' }}">
 {% if movedTo %}<meta http-equiv="refresh" content="0; url={{ movedTo }}">
 <link rel="canonical" href="{{ movedTo }}">{% else %}<link rel="canonical" href="{{ site.url }}{{ '/' if page.url == '/index.html' else page.url }}">{% endif %}
-<link rel="stylesheet" href="{{ '/css/site.css' | rel(page.url) }}">
+<link rel="stylesheet" href="{{ '/css/site.css' | rel(page.url) }}?v={{ cssVersion }}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
